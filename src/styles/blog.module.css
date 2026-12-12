@@ -167,7 +167,8 @@
   display: block;
   overflow-x: auto;
   border-collapse: collapse;
-  width: 100%;
+  width: max-content;
+  min-width: 100%;
   margin: 1rem 0;
   font-size: 0.95em;
   line-height: 1.6;
@@ -184,7 +185,7 @@
   white-space: nowrap;
 }
 .post :global(td) {
-  min-width: 4em;
+  min-width: 5em;
 }
 .post :global(tr:nth-child(even) td) {
   background: #fafafa;
