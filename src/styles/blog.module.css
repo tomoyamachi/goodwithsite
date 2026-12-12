@@ -161,3 +161,31 @@
 .post :global(.token.punctuation) {
   color: #ccc;
 }
+
+/* Markdownテーブルの表示 */
+.post :global(table) {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+.post :global(th),
+.post :global(td) {
+  border: 1px solid #ddd;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+.post :global(th) {
+  background: #f4f4f4;
+  white-space: nowrap;
+}
+.post :global(td) {
+  min-width: 4em;
+}
+.post :global(tr:nth-child(even) td) {
+  background: #fafafa;
+}
