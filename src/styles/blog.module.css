@@ -183,6 +183,8 @@
 }
 .post :global(td) {
   min-width: 5em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 .post :global(tr:nth-child(even) td) {
   background: #fafafa;
